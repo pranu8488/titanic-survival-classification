@@ -1,5 +1,3 @@
-# titanic-survival-classification
-
 # Titanic Survival Prediction: A Logistic Regression Approach
 ### Technical Work Sample: Binary Classification & Statistical Inference
 
@@ -16,3 +14,6 @@ This project predicts passenger survival on the Titanic using **Logistic Regress
 * **Gender Bias:** Being male significantly decreased the odds of survival compared to female passengers.
 * **Socio-Economic Impact:** 3rd-class passengers had roughly **80% lower odds** of survival compared to 1st-class passengers.
 * **Model Accuracy:** The final model achieved an overall accuracy of **89%**.
+
+* Google Colab Link : https://colab.research.google.com/drive/1mp2bbJRBtAs4sBxD5tMiH1XCX4qK0RA6#scrollTo=TxFDF8Em-XX0
+
